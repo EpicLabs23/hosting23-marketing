@@ -124,6 +124,7 @@ export const Stage: React.FC<{
         alignItems: "center",
         justifyContent: "center",
         gap: 36,
+        translate: "33px -90px"
       }}
     >
       {children}
