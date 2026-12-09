@@ -30,7 +30,8 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "voiceover:sheet": "node --experimental-strip-types --no-warnings tools/voiceover-sheet.mjs"
   },
   "allowScripts": {
     "esbuild": false
