@@ -9,29 +9,30 @@ Generated from `src/script.ts` by `npm run voiceover:sheet`. Edit the wording th
 - Leave about half a second of silence at the start and end of each clip.
 - If you change a word while reading, change it in `src/script.ts` too, so the captions match.
 
-Estimated total at a steady pace: about 3:40.
+Estimated total at a steady pace: about 4:10.
 
 ---
 
-## 1 / 20
+## 1 / 21
 
-`01-intro.mp3` · about 3 s
+`01-intro.mp3` · about 4 s
 
-> Hosting23.com সাধারণ কোন hosting service না  
+> Hosting23.com কোন সাধারণ hosting service না।  
+> কেন সেটা বুঝিয়ে বলছি।  
 
 ---
 
-## 2 / 20
+## 2 / 21
 
 `02-ecp.mp3` · about 12 s
 
-> পুরো eco system আমরা নিজেরাই বানিয়েছি।  
+> এর পুরো eco system আমরা নিজেরাই বানিয়েছি।  
 > দীর্ঘ দেড় যুগের App server management এর অভিজ্ঞতার সবটুকু ব্যাবহার করে।  
 > যেন আপনার App বা Website সার্ভারে চালাতে পারেন, যেভাবে আপনি অভ্যস্ত।  
 
 ---
 
-## 3 / 20
+## 3 / 21
 
 `03-audience.mp3` · about 12 s
 
@@ -40,7 +41,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 4 / 20
+## 4 / 21
 
 `04-ways.mp3` · about 10 s
 
@@ -49,7 +50,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 5 / 20
+## 5 / 21
 
 `05-languages.mp3` · about 25 s
 
@@ -61,7 +62,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 6 / 20
+## 6 / 21
 
 `06-databases.mp3` · about 6 s
 
@@ -71,7 +72,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 7 / 20
+## 7 / 21
 
 `07-db-browse.mp3` · about 5 s
 
@@ -79,7 +80,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 8 / 20
+## 8 / 21
 
 `08-one-click.mp3` · about 10 s
 
@@ -90,7 +91,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 9 / 20
+## 9 / 21
 
 `09-domain.mp3` · about 11 s
 
@@ -100,7 +101,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 10 / 20
+## 10 / 21
 
 `10-port.mp3` · about 8 s
 
@@ -108,7 +109,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 11 / 20
+## 11 / 21
 
 `11-terminal.mp3` · about 5 s
 
@@ -118,7 +119,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 12 / 20
+## 12 / 21
 
 `12-files.mp3` · about 10 s
 
@@ -127,7 +128,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 13 / 20
+## 13 / 21
 
 `13-editor.mp3` · about 8 s
 
@@ -136,7 +137,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 14 / 20
+## 14 / 21
 
 `14-cron.mp3` · about 8 s
 
@@ -146,7 +147,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 15 / 20
+## 15 / 21
 
 `15-logs.mp3` · about 13 s
 
@@ -157,7 +158,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 16 / 20
+## 16 / 21
 
 `16-git.mp3` · about 15 s
 
@@ -167,7 +168,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 17 / 20
+## 17 / 21
 
 `17-backup.mp3` · about 20 s
 
@@ -179,7 +180,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 18 / 20
+## 18 / 21
 
 `18-ai.mp3` · about 16 s
 
@@ -189,7 +190,7 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 19 / 20
+## 19 / 21
 
 `19-security.mp3` · about 13 s
 
@@ -199,9 +200,29 @@ Estimated total at a steady pace: about 3:40.
 
 ---
 
-## 20 / 20
+## 20 / 21
 
-`20-price.mp3` · about 11 s
+`20-support.mp3` · about 28 s
+
+> আমরা বুঝি site down হলে কেমন লাগে।  
+> মাথা ঠিক থাকে না।  
+> আমারও একই অবস্থা হয়।  
+> এই অবস্থায় formal support ticket লিখতে গেলে মাথা আরও গরম হয়।  
+> আমারও হয়।  
+> জরুরি অবস্থায় ডাইরেক্ট ফোন।  
+> Mobile অথবা WhatsApp।  
+> কথা বলবেন আপনার জন্য নির্ধারিত real engineer এর সাথে।  
+> সমাধান, সাথে সাথে।  
+> শুধু যে সার্ভার সমস্যা নিয়েই ফোন দিবেন, তা নয়।  
+> আপনার website এর সমস্যা নিয়েও আলাপ করতে পারেন।  
+> আমরা সমাধান দিব।  
+> ইনশাআল্লাহ।  
+
+---
+
+## 21 / 21
+
+`21-price.mp3` · about 11 s
 
 > আর দাম?  
 > Control Panel আমাদের নিজেদের, তৃতীয় পক্ষকে একটা টাকাও license fee দিতে হয়না।  

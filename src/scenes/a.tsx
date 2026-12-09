@@ -144,7 +144,7 @@ const LANGS = [
   "nodedotjs", "python", "php", "go",
   "rust", "dotnet", "ruby", "openjdk",
   "nextdotjs", "laravel", "django", "rubyonrails",
-  "deno", "bun", "elixir", "kotlin",
+  "deno", "react", "angular", "wordpress",
 ];
 
 export const Languages: React.FC = () => {
@@ -186,11 +186,11 @@ export const Languages: React.FC = () => {
       </Rise>
       <Rise at={detectAt + 4}>
         <Shot
-          src="shots/app-deploy.png"
-          crop={{ x: 280, y: 110, w: 980, h: 700 }}
-          title="ECP · App · Deploy"
+          src="shots/stack-detect.png"
+          crop={{ x: 128, y: 185, w: 780, h: 420 }}
+          title="ECP · Add New App"
           width={920}
-          highlights={[{ x: 508, y: 180, w: 592, h: 86, at: detectAt + 26 }]}
+          highlights={[{ x: 140, y: 398, w: 760, h: 112, at: detectAt + 26 }]}
         />
       </Rise>
       <Rise at={at("নিজেই করে")}>

@@ -9,13 +9,13 @@ import type { Timing } from "./timing";
 import { Audience, Ecp, Intro, Languages, Ways } from "./scenes/a";
 import { Databases, DbBrowse, Domain, OneClick, Port } from "./scenes/b";
 import { Cron, Editor, Files, Logs, Terminal } from "./scenes/c";
-import { Ai, Backup, Git, Price, Security } from "./scenes/d";
+import { Ai, Backup, Git, Price, Security, Support } from "./scenes/d";
 
 export const SCENE_COMPONENTS: React.FC[] = [
   Intro, Ecp, Audience, Ways, Languages,
   Databases, DbBrowse, OneClick, Domain, Port,
   Terminal, Files, Editor, Cron, Logs,
-  Git, Backup, Ai, Security, Price,
+  Git, Backup, Ai, Security, Support, Price,
 ];
 
 export type ReelProps = { timing: Timing | null };

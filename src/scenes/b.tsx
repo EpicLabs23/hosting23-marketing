@@ -123,13 +123,13 @@ export const Domain: React.FC = () => {
         <Rise at={at("ECP থেকেই")} style={{ position: "absolute", left: 0, top: 0 }}>
           <Shot
             src="shots/domains.png"
-            crop={{ x: 270, y: 100, w: 990, h: 400 }}
+            crop={{ x: 270, y: 168, w: 990, h: 270 }}
             title="ECP · Domains"
             width={900}
-            highlights={[{ x: 528, y: 178, w: 140, h: 255, at: sslAt + 6 }]}
+            highlights={[{ x: 528, y: 222, w: 132, h: 210, at: sslAt + 6 }]}
           />
         </Rise>
-        <Pop at={zoneAt} rotate={2} style={{ position: "absolute", left: 40, top: 360 }}>
+        <Pop at={zoneAt} rotate={2} style={{ position: "absolute", left: 40, top: 380 }}>
           <Shot src="shots/zone.png" crop={{ x: 280, y: 200, w: 980, h: 420 }} title="ECP · Zone Editor" width={860} />
         </Pop>
       </div>

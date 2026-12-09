@@ -6,14 +6,17 @@
 export type ScriptLine = { id: string; text: string };
 
 export const SCRIPT: ScriptLine[] = [
-  { id: "01-intro", text: "Hosting23.com. Not just another hosting service." },
+  {
+    id: "01-intro",
+    text: "Hosting23.com কোন সাধারণ hosting service না। কেন সেটা বুঝিয়ে বলছি।",
+  },
   {
     id: "02-ecp",
-    text: "আমাদের control panel এর নাম ECP, আমরা নিজেরাই বানিয়েছি। যেন আপনার App বা Website সার্ভারে চালাতে পারেন, যেভাবে আপনি অভ্যস্ত।",
+    text: "এর পুরো eco system আমরা নিজেরাই বানিয়েছি। দীর্ঘ দেড় যুগের App server management এর অভিজ্ঞতার সবটুকু ব্যাবহার করে। যেন আপনার App বা Website সার্ভারে চালাতে পারেন, যেভাবে আপনি অভ্যস্ত।",
   },
   {
     id: "03-audience",
-    text: "সার্ভার বিষয়ে আপনার অভিজ্ঞতা জিরো বা একশ, যেটাই হোক, এটা আপনার জন্যই। সফটওয়্যার এজেন্সি, ফ্রিল্যান্সার বা অনলাইন ব্যবসায়ী যাই হন, Hosting23 আপনার জন্যই।",
+    text: "আমাদের control panel এর নাম ECP, সার্ভার বিষয়ে আপনার অভিজ্ঞতা জিরো বা একশ, যেটাই হোক, এটা আপনার জন্যই। সফটওয়্যার এজেন্সি, ফ্রিল্যান্সার বা অনলাইন ব্যবসায়ী যাই হন, Hosting23 আপনার জন্যই।",
   },
   {
     id: "04-ways",
@@ -80,8 +83,12 @@ export const SCRIPT: ScriptLine[] = [
     text: "Application security এর জন্য আছে, WAF. এছাড়া network level DDoS protection এবং অন্যান্য security features. System security এর জন্য AI based security checkup এর পাশাপাশি সত্যিকারের hacker দিয়ে করা হয় penetration test.",
   },
   {
-    id: "20-price",
-    text: "আর দাম? Control Panel আমাদের নিজেদের, তৃতীয় পক্ষকে একটা টাকাও license fee দিতে হয়না। তাই server quality compromise না করেই সর্বনিম্ন দামে সেরাটা পাবেন Hosting23.com এ।",
+    id: "20-support",
+    text: "আমরা বুঝি site down হলে কেমন লাগে। মাথা ঠিক থাকে না। আমারও একই অবস্থা হয়। এই অবস্থায় formal support ticket লিখতে গেলে মাথা আরও গরম হয়। আমারও হয়। জরুরি অবস্থায় ডাইরেক্ট ফোন। Mobile অথবা WhatsApp। কথা বলবেন আপনার জন্য নির্ধারিত real engineer এর সাথে। সমাধান, সাথে সাথে। শুধু যে সার্ভার সমস্যা নিয়েই ফোন দিবেন, তা নয়। আপনার website এর সমস্যা নিয়েও আলাপ করতে পারেন। আমরা সমাধান দিব। ইনশাআল্লাহ।",
+  },
+  {
+    id: "21-price",
+    text: "আর দাম? Control Panel আমাদের নিজেদের, তৃতীয় পক্ষকে একটা টাকাও license fee দিতে হয়না। তাই server quality compromise না করেই সর্বনিম্ন দামে সেরাটা পাবেন Hosting23.com এ",
   },
 ];
 

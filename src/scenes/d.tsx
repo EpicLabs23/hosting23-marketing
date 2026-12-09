@@ -1,6 +1,6 @@
 import React from "react";
 import { Img, staticFile, useCurrentFrame } from "remotion";
-import { Card, Check, Chip, Headline, LogoTile, Mark, Pop, Rise, Shot, Stage, prog, useScene } from "../kit";
+import { Card, Check, Chip, Headline, Logo, LogoTile, Mark, Pop, Rise, Shot, Stage, prog, useScene } from "../kit";
 import { C, MONO } from "../theme";
 
 export const Git: React.FC = () => {
@@ -226,6 +226,130 @@ export const Security: React.FC = () => {
   );
 };
 
+// Three beats: the stress of a site being down (and of filling in a ticket
+// form), then a direct phone line to an engineer, then "not only servers".
+export const Support: React.FC = () => {
+  const { at } = useScene();
+  const frame = useCurrentFrame();
+  const callAt = at("জরুরি");
+  const scopeAt = at("শুধু যে");
+
+  if (frame < callAt) {
+    const ticketAt = at("formal support ticket");
+    const angryAt = at("মাথা আরও গরম");
+    const field = (label: string, w: number) => (
+      <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
+        <div style={{ fontSize: 26, color: C.muted, fontWeight: 600 }}>{label}</div>
+        <div style={{ height: 46, width: w, borderRadius: 10, border: `3px solid ${C.line}` }} />
+      </div>
+    );
+    return (
+      <Stage>
+        <Pop at={0} rotate={-2}>
+          <Card style={{ display: "flex", alignItems: "center", gap: 26, border: `4px solid ${C.bad}` }}>
+            <span style={{ fontFamily: MONO, fontSize: 64, fontWeight: 700, color: C.bad }}>503</span>
+            <span style={{ fontSize: 56, fontWeight: 800 }}>Site down</span>
+          </Card>
+        </Pop>
+        <Rise at={at("মাথা ঠিক")}>
+          <Headline size={80}>
+            <Mark at={at("মাথা ঠিক", 8)} color={C.bad}>মাথা ঠিক থাকে না</Mark>
+          </Headline>
+        </Rise>
+        <div style={{ position: "relative" }}>
+          <Pop at={ticketAt} rotate={1.5}>
+            <Card style={{ display: "flex", flexDirection: "column", gap: 16, width: 720 }}>
+              <div style={{ fontSize: 40, fontWeight: 800 }}>New support ticket</div>
+              {field("Subject", 632)}
+              <div style={{ display: "flex", gap: 20 }}>
+                {field("Department ▾", 306)}
+                {field("Priority ▾", 306)}
+              </div>
+              {field("Describe the problem", 632)}
+            </Card>
+          </Pop>
+          <Pop at={angryAt} rotate={-8} style={{ position: "absolute", right: -40, bottom: -30 }}>
+            <Chip bg={C.bad} color="#fff" size={44} style={{ border: "none" }}>
+              মাথা আরও গরম 🔥
+            </Chip>
+          </Pop>
+        </div>
+      </Stage>
+    );
+  }
+
+  if (frame < scopeAt) {
+    const engAt = at("real engineer");
+    return (
+      <Stage>
+        <Rise at={callAt}>
+          <Headline size={80}>
+            জরুরি অবস্থায় <Mark at={callAt + 8}>ডাইরেক্ট ফোন</Mark>
+          </Headline>
+        </Rise>
+        <div style={{ display: "flex", gap: 30 }}>
+          <Pop at={at("Mobile")} rotate={-3}>
+            <Card style={{ display: "flex", alignItems: "center", gap: 20, fontSize: 54, fontWeight: 800 }}>
+              <span style={{ fontSize: 70 }}>📞</span> Mobile
+            </Card>
+          </Pop>
+          <Pop at={at("WhatsApp")} rotate={3}>
+            <Card style={{ display: "flex", alignItems: "center", gap: 20, fontSize: 54, fontWeight: 800 }}>
+              <Logo name="whatsapp" size={76} /> WhatsApp
+            </Card>
+          </Pop>
+        </div>
+        <Pop at={engAt} rotate={-1.5}>
+          <Card style={{ display: "flex", alignItems: "center", gap: 28, padding: "30px 44px" }}>
+            <span style={{ fontSize: 96 }}>🧑‍💻</span>
+            <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
+              <div style={{ fontSize: 50, fontWeight: 800 }}>আপনার নির্ধারিত engineer</div>
+              <div style={{ fontSize: 36, color: C.teal, fontWeight: 700, display: "flex", alignItems: "center", gap: 12 }}>
+                <Check size={34} color={C.teal} /> Real human, not a bot
+              </div>
+            </div>
+          </Card>
+        </Pop>
+        <Pop at={at("সমাধান, সাথে")} rotate={-3}>
+          <Chip bg={C.orange} color="#fff" size={52} style={{ border: "none" }}>
+            ⚡ সমাধান, সাথে সাথে
+          </Chip>
+        </Pop>
+      </Stage>
+    );
+  }
+
+  return (
+    <Stage>
+      <Rise at={scopeAt}>
+        <Headline size={78}>শুধু সার্ভার না</Headline>
+      </Rise>
+      <div style={{ display: "flex", flexDirection: "column", gap: 18, alignItems: "center" }}>
+        {(
+          [
+            ["সার্ভারের সমস্যা", scopeAt + 10],
+            ["Website-এর সমস্যা", at("website")],
+          ] as [string, number][]
+        ).map(([label, t], i) => (
+          <Pop key={label} at={t} rotate={i % 2 ? 2 : -2}>
+            <Card style={{ display: "flex", alignItems: "center", gap: 22, fontSize: 56, fontWeight: 800 }}>
+              <Check size={52} /> {label}
+            </Card>
+          </Pop>
+        ))}
+      </div>
+      <Rise at={at("আমরা সমাধান")}>
+        <Headline size={84}>
+          <Mark at={at("আমরা সমাধান", 8)} color={C.teal}>সমাধান দিব</Mark>
+        </Headline>
+      </Rise>
+      <Rise at={at("ইনশাআল্লাহ")}>
+        <div style={{ fontSize: 50, fontWeight: 700, color: C.muted }}>ইনশাআল্লাহ</div>
+      </Rise>
+    </Stage>
+  );
+};
+
 export const Price: React.FC = () => {
   const { at, voiceFrames } = useScene();
   const frame = useCurrentFrame();
@@ -262,7 +386,7 @@ export const Price: React.FC = () => {
       <Pop at={Math.min(at("Hosting23.com"), voiceFrames - 10)}>
         <Card style={{ padding: "40px 60px", display: "flex", flexDirection: "column", alignItems: "center", gap: 20 }}>
           <Img src={staticFile("brand/hosting23.svg")} style={{ width: 640 }} />
-          <div style={{ fontSize: 46, fontWeight: 700, color: C.muted }}>ECP সহ হোস্টিং</div>
+          <div style={{ fontSize: 46, fontWeight: 700, color: C.muted }}>ECP powered hosting</div>
         </Card>
       </Pop>
     </Stage>
