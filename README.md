@@ -7,8 +7,11 @@ A 4:5 (1080×1350) promo reel built with [Remotion](https://www.remotion.dev): b
 ```bash
 npm i
 npm run dev                                   # preview in Remotion Studio
-npx remotion render Hosting23Reel out/hosting23-ecp-reel.mp4
+npm run render                                # final: out/hosting23-ecp-reel.mp4 (motion blur on)
+npm run render:draft                          # review: out/hosting23-ecp-reel-draft.mp4 (no motion blur)
 ```
+
+The motion blur on the visual area draws through a WebGL canvas. On a machine where Chrome can't use the GPU, it falls back to software rendering and a full render takes hours, so use `render:draft` there. On a machine with a working GPU, render the final with it, for example `npm run render -- --gl=angle-egl` (or `--gl=vulkan`).
 
 ## Adding the voiceover
 

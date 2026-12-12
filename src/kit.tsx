@@ -3,6 +3,7 @@ import React, { createContext, useContext } from "react";
 import {
   AbsoluteFill,
   Easing,
+  getInputProps,
   Img,
   staticFile,
   interpolate,
@@ -99,6 +100,32 @@ export const typed = (text: string, frame: number, start: number, cps = 28, fps 
 // Layout and type
 // ---------------------------------------------------------------------------
 
+// Motion blur on the visual area. It draws through a WebGL canvas, which is
+// very slow without a working GPU in Chrome (software SwiftShader). Turn it
+// off for quick review renders with `npm run render:draft`
+// (--props=draft-props.json); keep it on for final renders.
+const NO_BLUR = Boolean((getInputProps() as { noBlur?: boolean }).noBlur);
+// The blur canvas clips at its own edges, so it covers the whole area above
+// the caption band. Content keeps its own box inside it (920x960 at x=113,
+// y=0: the old 80/90 margins plus the 33px right, 90px up offset).
+const BLUR_W = 1080;
+const BLUR_H = 1060; // caption band starts at y=1070
+const CONTENT_BOX: React.CSSProperties = { position: "absolute", left: 113, top: 0, width: 920, height: 960 };
+
+const StageBlur: React.FC<{ children: React.ReactNode }> = ({ children }) =>
+  NO_BLUR ? (
+    <>{children}</>
+  ) : (
+    <HtmlInCanvasMotionBlur
+      durationInFrames={980}
+      width={BLUR_W}
+      height={BLUR_H}
+      style={{ position: "absolute", left: 0, top: 0 }}
+    >
+      {children}
+    </HtmlInCanvasMotionBlur>
+  );
+
 export const Stage: React.FC<{
   bg?: string;
   children: React.ReactNode;
@@ -116,27 +143,20 @@ export const Stage: React.FC<{
     }}
   >
     {/* visual area: everything above the caption band */}
-    <HtmlInCanvasMotionBlur
-      durationInFrames={980}
-      width={920}
-      height={960}
-      style={{ position: "absolute", top: 90, bottom: 300, left: 80, right: 80 }}
-    >
-      <AbsoluteFill
+    <StageBlur>
+      <div
         style={{
-          width: "auto",
-          height: "auto",
+          ...CONTENT_BOX,
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
           gap: 36,
-          translate: "33px -90px"
         }}
       >
         {children}
-      </AbsoluteFill>
-    </HtmlInCanvasMotionBlur>
+      </div>
+    </StageBlur>
   </AbsoluteFill>
 );
 

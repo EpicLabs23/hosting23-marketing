@@ -33,7 +33,9 @@
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc",
     "voiceover:sheet": "node --experimental-strip-types --no-warnings tools/voiceover-sheet.mjs",
-    "voiceover:align": "node --experimental-strip-types --no-warnings tools/voiceover-align.mjs"
+    "voiceover:align": "node --experimental-strip-types --no-warnings tools/voiceover-align.mjs",
+    "render": "remotion render Hosting23Reel out/hosting23-ecp-reel.mp4",
+    "render:draft": "remotion render Hosting23Reel out/hosting23-ecp-reel-draft.mp4 --props=draft-props.json"
   },
   "allowScripts": {
     "esbuild": false
