@@ -12,6 +12,7 @@
     "@remotion/cli": "4.0.548",
     "@remotion/google-fonts": "4.0.548",
     "@remotion/media": "4.0.548",
+    "@remotion/motion-blur": "4.0.548",
     "@remotion/transitions": "4.0.548",
     "mediabunny": "^1.66.0",
     "react": "19.3.1",

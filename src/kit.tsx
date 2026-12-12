@@ -1,3 +1,4 @@
+import { HtmlInCanvasMotionBlur } from "@remotion/motion-blur";
 import React, { createContext, useContext } from "react";
 import {
   AbsoluteFill,
@@ -111,24 +112,27 @@ export const Stage: React.FC<{
     }}
   >
     {/* visual area: everything above the caption band */}
-    <AbsoluteFill
-      style={{
-        top: 90,
-        bottom: 300,
-        left: 80,
-        right: 80,
-        width: "auto",
-        height: "auto",
-        display: "flex",
-        flexDirection: "column",
-        alignItems: "center",
-        justifyContent: "center",
-        gap: 36,
-        translate: "33px -90px"
-      }}
+    <HtmlInCanvasMotionBlur
+      durationInFrames={980}
+      width={920}
+      height={960}
+      style={{ position: "absolute", top: 90, bottom: 300, left: 80, right: 80 }}
     >
-      {children}
-    </AbsoluteFill>
+      <AbsoluteFill
+        style={{
+          width: "auto",
+          height: "auto",
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          justifyContent: "center",
+          gap: 36,
+          translate: "33px -90px"
+        }}
+      >
+        {children}
+      </AbsoluteFill>
+    </HtmlInCanvasMotionBlur>
   </AbsoluteFill>
 );
 
