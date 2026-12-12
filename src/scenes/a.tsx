@@ -10,14 +10,17 @@ export const Intro: React.FC = () => {
       <Pop at={0}>
         <Img src={staticFile("brand/hosting23.svg")} style={{ width: 820 }} />
       </Pop>
-      <Rise at={at("Not")}>
-        <Headline size={92}>Not just another</Headline>
+      <Rise at={at("কোনো সাধারণ")}>
+        <Headline size={96}>কোনো সাধারণ</Headline>
       </Rise>
       <Rise at={at("hosting service")}>
         <Headline size={110}>
-          <Mark at={at("hosting service", 6)}>hosting service.</Mark>
+          <Mark at={at("hosting service", 6)}>hosting service</Mark> না
         </Headline>
       </Rise>
+      <Pop at={at("কেন সেটা")} rotate={-2}>
+        <Chip size={48} dot={C.orange}>কেন? বুঝিয়ে বলছি</Chip>
+      </Pop>
     </Stage>
   );
 };
@@ -26,22 +29,19 @@ export const Ecp: React.FC = () => {
   const { at } = useScene();
   return (
     <Stage>
-      <div style={{ display: "flex", alignItems: "center", gap: 30 }}>
-        <Pop at={2} rotate={-3}>
-          <Card style={{ padding: "22px 34px" }}>
-            <Img src={staticFile("brand/ecp.svg")} style={{ width: 250 }} />
-          </Card>
-        </Pop>
-        <Rise at={at("আমরা নিজেরাই")}>
-          <Headline size={78} style={{ textAlign: "left" }}>
-            <Mark at={at("আমরা নিজেরাই", 8)}>নিজেরাই</Mark>
-            <br />
-            বানিয়েছি
-          </Headline>
-        </Rise>
-      </div>
+      <Rise at={0}>
+        <Headline size={58}>পুরো ecosystem</Headline>
+      </Rise>
+      <Rise at={at("আমরা নিজেরাই")}>
+        <Headline size={84}>
+          <Mark at={at("আমরা নিজেরাই", 8)}>নিজেরাই</Mark> বানিয়েছি
+        </Headline>
+      </Rise>
+      <Pop at={at("দীর্ঘ")} rotate={-2}>
+        <Chip size={38} dot={C.teal}>দেড় যুগের server management অভিজ্ঞতা</Chip>
+      </Pop>
       <Rise at={at("যেন আপনার")}>
-        <Shot src="shots/dashboard.png" crop={{ x: 0, y: 0, w: 1280, h: 820 }} title="ECP · Dashboard" width={920} zoom={1.12} />
+        <Shot src="shots/dashboard.png" crop={{ x: 0, y: 0, w: 1280, h: 700 }} title="ECP · Dashboard" width={880} zoom={1.12} />
       </Rise>
     </Stage>
   );
@@ -55,10 +55,25 @@ export const Audience: React.FC = () => {
     extrapolateRight: "clamp",
   });
   const cardsAt = at("সফটওয়্যার");
-  if (frame < cardsAt) {
+  const meterAt = at("সার্ভার বিষয়ে");
+  if (frame < meterAt) {
     return (
       <Stage>
         <Rise at={0}>
+          <Headline size={72}>আমাদের control panel</Headline>
+        </Rise>
+        <Pop at={at("ECP")} rotate={-3}>
+          <Card style={{ padding: "30px 48px" }}>
+            <Img src={staticFile("brand/ecp.svg")} style={{ width: 420 }} />
+          </Card>
+        </Pop>
+      </Stage>
+    );
+  }
+  if (frame < cardsAt) {
+    return (
+      <Stage>
+        <Rise at={meterAt}>
           <Headline size={84}>সার্ভারের অভিজ্ঞতা</Headline>
         </Rise>
         <Rise at={at("জিরো", -6)}>

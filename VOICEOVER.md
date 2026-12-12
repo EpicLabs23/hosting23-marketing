@@ -9,7 +9,7 @@ Generated from `src/script.ts` by `npm run voiceover:sheet`. Edit the wording th
 - Leave about half a second of silence at the start and end of each clip.
 - If you change a word while reading, change it in `src/script.ts` too, so the captions match.
 
-Estimated total at a steady pace: about 4:10.
+Estimated total at a steady pace: about 4:08.
 
 ---
 
@@ -17,7 +17,7 @@ Estimated total at a steady pace: about 4:10.
 
 `01-intro.mp3` · about 4 s
 
-> Hosting23.com কোন সাধারণ hosting service না।  
+> Hosting23.com কোনো সাধারণ hosting service না।  
 > কেন সেটা বুঝিয়ে বলছি।  
 
 ---
@@ -26,8 +26,8 @@ Estimated total at a steady pace: about 4:10.
 
 `02-ecp.mp3` · about 12 s
 
-> এর পুরো eco system আমরা নিজেরাই বানিয়েছি।  
-> দীর্ঘ দেড় যুগের App server management এর অভিজ্ঞতার সবটুকু ব্যাবহার করে।  
+> এর পুরো ecosystem আমরা নিজেরাই বানিয়েছি।  
+> দীর্ঘ দেড় যুগের App server management এর অভিজ্ঞতার সবটুকু ব্যবহার করে।  
 > যেন আপনার App বা Website সার্ভারে চালাতে পারেন, যেভাবে আপনি অভ্যস্ত।  
 
 ---
@@ -45,7 +45,7 @@ Estimated total at a steady pace: about 4:10.
 
 `04-ways.mp3` · about 10 s
 
-> Webhook, Control Panel বা শুধু একটা prompt, যেভাবে আপনি অভ্যস্ত, সেভাবেই সার্ভারে চালাতে পারবেন আপনার App বা Website.  
+> Webhook, Control Panel বা শুধু একটা prompt, যেভাবে আপনি অভ্যস্ত, সেভাবেই সার্ভারে চালাতে পারবেন আপনার App বা Website।  
 > তৃতীয় কারো সাহায্য ছাড়াই, সহজে।  
 
 ---
@@ -105,7 +105,7 @@ Estimated total at a steady pace: about 4:10.
 
 `10-port.mp3` · about 8 s
 
-> আপনার App যদি 3000 অথবা অন্য কোন পোর্টে চলে, Custom Port Mapping দিয়ে সেটাকেও নিজের Domain-এ খুলতে পারবেন।  
+> আপনার App যদি 3000 অথবা অন্য কোনো পোর্টে চলে, Custom Port Mapping দিয়ে সেটাকেও নিজের Domain-এ খুলতে পারবেন।  
 
 ---
 
@@ -114,7 +114,7 @@ Estimated total at a steady pace: about 4:10.
 `11-terminal.mp3` · about 5 s
 
 > আছে unrestricted web terminal, যা খুশি তাই করুন।  
-> স্বাধীন ভাবে।  
+> স্বাধীনভাবে।  
 > নিরাপত্তা ঝুঁকিও নেই।  
 
 ---
@@ -172,9 +172,9 @@ Estimated total at a steady pace: about 4:10.
 
 `17-backup.mp3` · about 20 s
 
-> খুব গুরুত্বপূর্ণ Data যেমন, Database, upload directory ইত্যাদি backup করুন super secured remote backup service এ।  
+> খুব গুরুত্বপূর্ণ Data যেমন, Database, upload directory ইত্যাদি backup করুন super secure remote backup service এ।  
 > Restore করতে পারবেন latest version অথবা যেকোনো তারিখে।  
-> Data backup copy থাকবে তিনটা আলাদা ডেটা সেন্টারে, কোনো ভাবেই যেন Data হারাতে না পারে, সেটা আমরা নিশ্চিত করবো।  
+> Data backup copy থাকবে তিনটা আলাদা ডেটা সেন্টারে, কোনোভাবেই যেন Data হারাতে না পারে, সেটা আমরা নিশ্চিত করবো।  
 > ইনশাআল্লাহ।  
 > Backup setup করাটাও খুব সহজ।  
 
@@ -182,11 +182,11 @@ Estimated total at a steady pace: about 4:10.
 
 ## 18 / 21
 
-`18-ai.mp3` · about 16 s
+`18-ai.mp3` · about 15 s
 
 > ECP তে আছে অনেক অনেক ফিচার, তারপরেও অনেক সহজ।  
-> আরও সহজ করতে আছে, MCP server and AI plugin for your favourite AI agents.  
-> Control Panel এ না ঢুকেও সরাসরি AI chat window থেকেই আপনার App deploy করে ফেলতে পারবেন।  
+> আরও সহজ করতে আছে, MCP server, AI plugin ইত্যাদি।  
+> Control Panel এ না ঢুকেও সরাসরি আপনার AI chat window থেকেই আপনার App deploy করে ফেলতে পারবেন।  
 
 ---
 
@@ -225,7 +225,7 @@ Estimated total at a steady pace: about 4:10.
 `21-price.mp3` · about 11 s
 
 > আর দাম?  
-> Control Panel আমাদের নিজেদের, তৃতীয় পক্ষকে একটা টাকাও license fee দিতে হয়না।  
-> তাই server quality compromise না করেই সর্বনিম্ন দামে সেরাটা পাবেন Hosting23.com এ  
+> Control Panel আমাদের নিজেদের, তৃতীয় পক্ষকে একটা টাকাও license fee দিতে হয় না।  
+> তাই server quality compromise না করেই সর্বনিম্ন দামে সেরাটা পাবেন Hosting23.com এ।  
 
 ---

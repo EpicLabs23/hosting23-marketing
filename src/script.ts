@@ -8,11 +8,11 @@ export type ScriptLine = { id: string; text: string };
 export const SCRIPT: ScriptLine[] = [
   {
     id: "01-intro",
-    text: "Hosting23.com কোন সাধারণ hosting service না। কেন সেটা বুঝিয়ে বলছি।",
+    text: "Hosting23.com কোনো সাধারণ hosting service না। কেন সেটা বুঝিয়ে বলছি।",
   },
   {
     id: "02-ecp",
-    text: "এর পুরো eco system আমরা নিজেরাই বানিয়েছি। দীর্ঘ দেড় যুগের App server management এর অভিজ্ঞতার সবটুকু ব্যাবহার করে। যেন আপনার App বা Website সার্ভারে চালাতে পারেন, যেভাবে আপনি অভ্যস্ত।",
+    text: "এর পুরো ecosystem আমরা নিজেরাই বানিয়েছি। দীর্ঘ দেড় যুগের App server management এর অভিজ্ঞতার সবটুকু ব্যবহার করে। যেন আপনার App বা Website সার্ভারে চালাতে পারেন, যেভাবে আপনি অভ্যস্ত।",
   },
   {
     id: "03-audience",
@@ -20,7 +20,7 @@ export const SCRIPT: ScriptLine[] = [
   },
   {
     id: "04-ways",
-    text: "Webhook, Control Panel বা শুধু একটা prompt, যেভাবে আপনি অভ্যস্ত, সেভাবেই সার্ভারে চালাতে পারবেন আপনার App বা Website. তৃতীয় কারো সাহায্য ছাড়াই, সহজে।",
+    text: "Webhook, Control Panel বা শুধু একটা prompt, যেভাবে আপনি অভ্যস্ত, সেভাবেই সার্ভারে চালাতে পারবেন আপনার App বা Website। তৃতীয় কারো সাহায্য ছাড়াই, সহজে।",
   },
   {
     id: "05-languages",
@@ -44,11 +44,11 @@ export const SCRIPT: ScriptLine[] = [
   },
   {
     id: "10-port",
-    text: "আপনার App যদি 3000 অথবা অন্য কোন পোর্টে চলে, Custom Port Mapping দিয়ে সেটাকেও নিজের Domain-এ খুলতে পারবেন।",
+    text: "আপনার App যদি 3000 অথবা অন্য কোনো পোর্টে চলে, Custom Port Mapping দিয়ে সেটাকেও নিজের Domain-এ খুলতে পারবেন।",
   },
   {
     id: "11-terminal",
-    text: "আছে unrestricted web terminal, যা খুশি তাই করুন। স্বাধীন ভাবে। নিরাপত্তা ঝুঁকিও নেই।",
+    text: "আছে unrestricted web terminal, যা খুশি তাই করুন। স্বাধীনভাবে। নিরাপত্তা ঝুঁকিও নেই।",
   },
   {
     id: "12-files",
@@ -72,11 +72,11 @@ export const SCRIPT: ScriptLine[] = [
   },
   {
     id: "17-backup",
-    text: "খুব গুরুত্বপূর্ণ Data যেমন, Database, upload directory ইত্যাদি backup করুন super secured remote backup service এ। Restore করতে পারবেন latest version অথবা যেকোনো তারিখে। Data backup copy থাকবে তিনটা আলাদা ডেটা সেন্টারে, কোনো ভাবেই যেন Data হারাতে না পারে, সেটা আমরা নিশ্চিত করবো। ইনশাআল্লাহ। Backup setup করাটাও খুব সহজ।",
+    text: "খুব গুরুত্বপূর্ণ Data যেমন, Database, upload directory ইত্যাদি backup করুন super secure remote backup service এ। Restore করতে পারবেন latest version অথবা যেকোনো তারিখে। Data backup copy থাকবে তিনটা আলাদা ডেটা সেন্টারে, কোনোভাবেই যেন Data হারাতে না পারে, সেটা আমরা নিশ্চিত করবো। ইনশাআল্লাহ। Backup setup করাটাও খুব সহজ।",
   },
   {
     id: "18-ai",
-    text: "ECP তে আছে অনেক অনেক ফিচার, তারপরেও অনেক সহজ। আরও সহজ করতে আছে, MCP server and AI plugin for your favourite AI agents. Control Panel এ না ঢুকেও সরাসরি AI chat window থেকেই আপনার App deploy করে ফেলতে পারবেন।",
+    text: "ECP তে আছে অনেক অনেক ফিচার, তারপরেও অনেক সহজ। আরও সহজ করতে আছে, MCP server, AI plugin ইত্যাদি। Control Panel এ না ঢুকেও সরাসরি আপনার AI chat window থেকেই আপনার App deploy করে ফেলতে পারবেন।",
   },
   {
     id: "19-security",
@@ -88,7 +88,7 @@ export const SCRIPT: ScriptLine[] = [
   },
   {
     id: "21-price",
-    text: "আর দাম? Control Panel আমাদের নিজেদের, তৃতীয় পক্ষকে একটা টাকাও license fee দিতে হয়না। তাই server quality compromise না করেই সর্বনিম্ন দামে সেরাটা পাবেন Hosting23.com এ",
+    text: "আর দাম? Control Panel আমাদের নিজেদের, তৃতীয় পক্ষকে একটা টাকাও license fee দিতে হয় না। তাই server quality compromise না করেই সর্বনিম্ন দামে সেরাটা পাবেন Hosting23.com এ।",
   },
 ];
 
