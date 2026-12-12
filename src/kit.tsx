@@ -10,23 +10,27 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
+import { makeClock } from "./align";
 import { C, DISPLAY, MONO } from "./theme";
 
 // ---------------------------------------------------------------------------
 // Scene context: lets a scene place a visual beat where a word is spoken.
 // ---------------------------------------------------------------------------
 
-type SceneInfo = { text: string; voiceFrames: number; frames: number };
-const SceneCtx = createContext<SceneInfo>({ text: "", voiceFrames: 90, frames: 90 });
+type SceneInfo = { id: string; text: string; voiceFrames: number; frames: number };
+const SceneCtx = createContext<SceneInfo>({ id: "", text: "", voiceFrames: 90, frames: 90 });
 export const SceneProvider = SceneCtx.Provider;
 
 export const useScene = () => {
   const s = useContext(SceneCtx);
-  // Frame at which `keyword` is (roughly) spoken, assuming even pacing.
+  const { fps } = useVideoConfig();
+  const clock = makeClock(s.id, s.text, s.voiceFrames, fps);
+  // Frame at which `keyword` is spoken (aligned to the clip's pauses when
+  // src/voiceover-align.json is current, else assuming even pacing).
   const at = (keyword: string, offset = 0) => {
     const i = s.text.indexOf(keyword);
     if (i < 0) return offset;
-    return Math.round((i / s.text.length) * s.voiceFrames) + offset;
+    return clock(i) + offset;
   };
   const frac = (f: number) => Math.round(f * s.frames);
   return { ...s, at, frac };

@@ -1,9 +1,10 @@
 import React from "react";
-import { useCurrentFrame } from "remotion";
+import { useCurrentFrame, useVideoConfig } from "remotion";
+import { makeClock } from "./align";
 import { C, DISPLAY } from "./theme";
 
 // Shows the spoken line a few words at a time, highlighting the current word.
-// Word timing assumes even pacing across the scene's voice length.
+// Word timing follows src/voiceover-align.json when current, else even pacing.
 
 const MAX_CHUNK_CHARS = 26;
 
@@ -38,19 +39,19 @@ const chunkWords = (words: string[]) => {
   return chunks;
 };
 
-export const Captions: React.FC<{ text: string; voiceFrames: number }> = ({
+export const Captions: React.FC<{ id: string; text: string; voiceFrames: number }> = ({
+  id,
   text,
   voiceFrames,
 }) => {
   const frame = useCurrentFrame();
-  const words = text.split(/\s+/).filter(Boolean);
-  const weights = words.map((w) => w.length + 2);
-  const total = weights.reduce((a, b) => a + b, 0);
+  const { fps } = useVideoConfig();
+  const clock = makeClock(id, text, voiceFrames, fps);
+  const words: string[] = [];
   const starts: number[] = [];
-  let acc = 0;
-  for (const w of weights) {
-    starts.push((acc / total) * voiceFrames);
-    acc += w;
+  for (const m of text.matchAll(/\S+/g)) {
+    words.push(m[0]);
+    starts.push(clock(m.index ?? 0));
   }
   let current = 0;
   for (let i = 0; i < words.length; i++) if (frame >= starts[i]) current = i;

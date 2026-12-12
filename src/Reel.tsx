@@ -38,11 +38,11 @@ export const SceneShell: React.FC<{
   const Scene = SCENE_COMPONENTS[index];
   const { text, id } = SCRIPT[index];
   return (
-    <SceneProvider value={{ text, voiceFrames, frames }}>
+    <SceneProvider value={{ id, text, voiceFrames, frames }}>
       <AbsoluteFill>
         <Scene />
-        <Captions text={text} voiceFrames={voiceFrames} />
-        {clip ? <Audio src={staticFile(`voiceover/${id}.mp3`)} /> : null}
+        <Captions id={id} text={text} voiceFrames={voiceFrames} />
+        {clip ? <Audio src={staticFile(`voiceover/${id}.mp3`)} durationInFrames={503} /> : null}
       </AbsoluteFill>
     </SceneProvider>
   );

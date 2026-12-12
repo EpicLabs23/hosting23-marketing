@@ -156,12 +156,12 @@ export const Ai: React.FC = () => {
         </div>
         <div style={{ display: "flex", gap: 26 }}>
           {["claude", "googlegemini", "githubcopilot", "cursor"].map((n, i) => (
-            <Pop key={n} at={at("favourite") + i * 5} rotate={i % 2 ? 3 : -3}>
+            <Pop key={n} at={at("AI plugin", 12) + i * 5} rotate={i % 2 ? 3 : -3}>
               <LogoTile name={n} tile={170} size={100} />
             </Pop>
           ))}
         </div>
-        <Rise at={at("favourite")}>
+        <Rise at={at("AI plugin", 12)}>
           <Headline size={56} color={C.muted}>আপনার প্রিয় AI agent থেকেই</Headline>
         </Rise>
       </Stage>

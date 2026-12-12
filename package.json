@@ -32,7 +32,8 @@
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc",
-    "voiceover:sheet": "node --experimental-strip-types --no-warnings tools/voiceover-sheet.mjs"
+    "voiceover:sheet": "node --experimental-strip-types --no-warnings tools/voiceover-sheet.mjs",
+    "voiceover:align": "node --experimental-strip-types --no-warnings tools/voiceover-align.mjs"
   },
   "allowScripts": {
     "esbuild": false

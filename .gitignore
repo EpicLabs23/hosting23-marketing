@@ -7,3 +7,6 @@ dist
 out
 
 out/
+
+# Voiceover clips stay out of plain git (LFS or object storage later).
+public/voiceover/
