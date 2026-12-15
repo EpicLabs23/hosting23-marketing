@@ -4,6 +4,7 @@ import { Reel, ReelProps, SceneShell } from "./Reel";
 import { SCRIPT } from "./script";
 import { FPS, H, W } from "./theme";
 import { computeTiming } from "./timing";
+import { CinematicComposition } from "./cinematic/Composition";
 
 const calcReel: CalculateMetadataFunction<ReelProps> = async () => {
   const timing = await computeTiming();
@@ -36,6 +37,7 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ timing: null }}
       calculateMetadata={calcReel}
     />
+    <CinematicComposition />
     <Folder name="Scenes">
       {SCRIPT.map((s, i) => (
         <Composition

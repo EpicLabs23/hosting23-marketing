@@ -2,6 +2,15 @@
 
 A 4:5 (1080×1350) promo reel built with [Remotion](https://www.remotion.dev): bold Bangla kinetic type, animated ECP mock screens and word-by-word captions. It has one scene per voiceover paragraph.
 
+## Alternate cinematic launch film
+
+`Hosting23CinematicLaunch` is a completely separate 42-second 4:5 brand film, using original cinematic photography, Bengali editorial typography, an original instrumental score and a real ECP product reveal. See [CINEMATIC.md](CINEMATIC.md) for the timeline, assets, and production details.
+
+```bash
+npm run render:cinematic        # out/hosting23-cinematic-launch.mp4
+npm run render:cinematic:draft  # half-size review export
+```
+
 ## Commands
 
 ```bash

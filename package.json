@@ -35,7 +35,10 @@
     "voiceover:sheet": "node --experimental-strip-types --no-warnings tools/voiceover-sheet.mjs",
     "voiceover:align": "node --experimental-strip-types --no-warnings tools/voiceover-align.mjs",
     "render": "remotion render Hosting23Reel out/hosting23-ecp-reel.mp4",
-    "render:draft": "remotion render Hosting23Reel out/hosting23-ecp-reel-draft.mp4 --props=draft-props.json"
+    "render:draft": "remotion render Hosting23Reel out/hosting23-ecp-reel-draft.mp4 --props=draft-props.json",
+    "render:cinematic": "remotion render src/cinematic/index.ts Hosting23CinematicLaunch out/hosting23-cinematic-launch.mp4",
+    "render:cinematic:draft": "remotion render src/cinematic/index.ts Hosting23CinematicLaunch out/hosting23-cinematic-launch-draft.mp4 --scale=0.5 --jpeg-quality=78",
+    "score:cinematic": "python3 tools/cinematic-score.py"
   },
   "allowScripts": {
     "esbuild": false
